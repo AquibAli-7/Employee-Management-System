@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="93132cc2-2909-459d-8fb5-c79804bef09f" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/ResultSet2xml.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/jcalendar_tz_1_3_3_4.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/mysql_connector_java_8_0_28.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/mysql_connector_java_8_0_29.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/employee management system.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/employee/management/system/AddEmployee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/employee/management/system/Login.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/employee/management/system/Main_class.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/employee/management/system/RemoveEmployee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/employee/management/system/Splash.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/employee/management/system/View_Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/employee/management/system/conn.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/icons/LoginB.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/icons/delete.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/icons/front.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/icons/home.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/icons/print.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/icons/rback.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/icons/second.jpg" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="33E5fr1FgcgLmZEG1iPVhD8i311" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.AddEmployee.executor": "Run",
+    "Application.Login.executor": "Run",
+    "Application.Main_class (1).executor": "Run",
+    "Application.Main_class.executor": "Run",
+    "Application.RemoveEmployee.executor": "Run",
+    "Application.Splash.executor": "Run",
+    "Application.View_Employee.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "onboarding.tips.debug.path": "C:/Users/ASUS/OneDrive/Desktop/JAVA-PROGRAM/employee management system/src/Main.java",
+    "project.structure.last.edited": "Libraries",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2678161"
+  }
+}]]></component>
+  <component name="RunManager" selected="Application.Splash">
+    <configuration name="AddEmployee" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="employee.management.system.AddEmployee" />
+      <module name="employee management system" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="employee.management.system.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Login" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="employee.management.system.Login" />
+      <module name="employee management system" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="employee.management.system.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RemoveEmployee" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="employee.management.system.RemoveEmployee" />
+      <module name="employee management system" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="employee.management.system.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Splash" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="employee.management.system.Splash" />
+      <module name="employee management system" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="employee.management.system.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="View_Employee" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="employee.management.system.View_Employee" />
+      <module name="employee management system" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="employee.management.system.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Splash" />
+        <item itemvalue="Application.Login" />
+        <item itemvalue="Application.AddEmployee" />
+        <item itemvalue="Application.View_Employee" />
+        <item itemvalue="Application.RemoveEmployee" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.23892.409" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="93132cc2-2909-459d-8fb5-c79804bef09f" name="Changes" comment="" />
+      <created>1758869507679</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1758869507679</updated>
+    </task>
+    <servers />
+  </component>
+</project>
